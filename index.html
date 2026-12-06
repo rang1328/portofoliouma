@@ -6,7 +6,6 @@
 <title>Rangga Surya Kusuma · Portofolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="fotobg1.jpeg">
 <style>
 :root{--sp:0;--bg:#FFEFC4;--bg2:#97D7FF;--a:#4D8DBA;--d:#086288;--text:#05374f;--muted:#3f6f8c;--glass:rgba(255,255,255,.45);--glass-b:rgba(255,255,255,.8);--shadow:0 20px 50px rgba(8,98,136,.2);--g1:#086288;--o1:#97D7FF;--o2:#4D8DBA;--o3:#FFEFC4;--day:1;--night:0;--dock:rgba(255,255,255,.92);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--day:0;--night:1;--bg:#032a3d;--bg2:#086288;--text:#FFEFC4;--muted:#97D7FF;--glass:rgba(255,255,255,.08);--glass-b:rgba(255,255,255,.2);--shadow:0 20px 50px rgba(0,20,40,.5);--g1:#97D7FF;--o1:#4D8DBA;--o2:#97D7FF;--o3:#086288;--dock:rgba(8,42,61,.94)}}
@@ -30,13 +29,7 @@ body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--text);back
 .fx,.ch{opacity:0;animation:up .9s cubic-bezier(.22,1,.36,1) forwards;animation-delay:var(--d,1.6s)}
 .ch{display:inline-block;animation-delay:calc(var(--i)*45ms + 1.5s)}
 @keyframes up{from{opacity:0;transform:translateY(50px) rotate(4deg)}to{opacity:1;transform:none}}
-.hero{position:relative;isolation:isolate;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:60px 20px 110px;--text:#FFF8E6;--muted:rgba(255,248,230,.78);--g1:#BFE9FF;--a:#9BD8FF;--glass:rgba(8,42,61,.22);--glass-b:rgba(255,255,255,.34)}
-/* Foto background konten atas, digradasi agar menyatu dengan bg section berikutnya */
-.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url("fotobg1.jpeg") center 22%/cover no-repeat;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 42%,rgba(0,0,0,.72) 60%,rgba(0,0,0,.28) 78%,transparent 92%);mask-image:linear-gradient(to bottom,#000 0%,#000 42%,rgba(0,0,0,.72) 60%,rgba(0,0,0,.28) 78%,transparent 92%);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(to bottom,rgba(4,26,38,.72) 0%,rgba(4,26,38,.5) 38%,rgba(4,26,38,.18) 62%,rgba(4,26,38,0) 80%),linear-gradient(to bottom,transparent 50%,color-mix(in srgb,var(--bg) 40%,transparent) 74%,transparent 100%)}
-.hero .btn.p{background:linear-gradient(135deg,#4D8DBA,#086288);border-color:transparent;color:#fff}
-.hero .mouse{mix-blend-mode:difference;border-color:#fff}
-.hero .mouse::after{background:#fff}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:60px 20px 110px}
 .tag{display:inline-block;padding:7px 16px;border-radius:999px;font-size:.82rem;font-weight:600;color:var(--g1);margin-bottom:26px}
 h1{font-size:clamp(2.8rem,10vw,7rem);line-height:1.02;letter-spacing:-.045em;font-weight:800}
 .ln{display:block}.w{display:inline-block;white-space:nowrap}.accent{color:var(--g1)}
